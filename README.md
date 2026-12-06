@@ -12,9 +12,7 @@ MioFisio.it is a web app that helps physiotherapy and osteopathy studios run the
 - 🏋️ **Home exercises** with reminders for patients
 - 🧾 **Invoicing for Italian healthcare**: progressive numbering, stamp duty and INPS 4% handling, and Sistema Tessera Sanitaria submission
 
-![MioFisio agenda ex1](./assets/agenda1.jpg)
-![MioFisio agenda ex2](./assets/agenda2.jpg)
-![MioFisio agenda ex3](./assets/agenda3.jpg)
+<p><img src="./assets/agenda1.jpg" width="32%"> <img src="./assets/agenda2.jpg"width="32%"> <img src="./assets/agenda3.jpg" width="32%"></p>
 
 MioFisio.it is also a patient-facing portal: people can search for physiotherapists and osteopaths near them, compare public profiles with specialties and services, and book an appointment online in a few taps. Bookings land straight in the therapist's agenda, so the same tool that runs the studio also helps it get found by new patients.
 
