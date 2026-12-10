@@ -19,7 +19,7 @@ MioFisio.it is also a patient-facing portal: people can search for physiotherapi
 ## 🎬 Content & creative coding
 
 I also produce the product's social content: animated 3D/2D explainer reels made with **Three.js** and **Remotion**, plus AI-generated anatomy videos, published on Instagram at [@miofisio.it_gestionale](https://www.instagram.com/miofisio.it_gestionale/).
-![MioFisio Profile got 100k+ views in the last 7 days](./assets/Screenshot_20261206_015610_Instagram.jpg)
+<p><img src="./assets/Screenshot_20261206_015610_Instagram.jpg" width="32%"></p>
 
 ## 📫 Contact
 
